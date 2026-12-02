@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.pptx
+local_storage/
+.pytest_cache/

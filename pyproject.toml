@@ -1,0 +1,8 @@
+[project]
+name = "muse-ppt-tool"
+version = "0.1.0"
+description = "LLM structured output + fixed pipeline PPT generation"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
